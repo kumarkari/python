@@ -2,9 +2,9 @@ import yfinance as yf
 import matplotlib.pyplot as plt
 
 # Define the ticker symbol for NIFTY 50
-ticker = '^SBIN'
+ticker = 'SBIN'
 start_date = '2023-01-01'
-end_date = '2024-08-05'
+end_date = '2025-01-31'
 
 # Fetch historical data for NIFTY 50
 nifty_data = yf.download(ticker, start=start_date, end=end_date)

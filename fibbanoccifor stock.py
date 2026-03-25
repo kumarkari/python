@@ -15,7 +15,7 @@ data = {
     "resolution": "5",
     "date_format": "1",
     "range_from": "2024-06-01",
-    "range_to": "2024-08-06",
+    "range_to": "2025-01-31",
     "cont_flag": "1"
 }
 

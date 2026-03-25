@@ -48,7 +48,7 @@ def identify_growing_stocks(df):
 if __name__ == "__main__":
     ticker = 'ZOMATO.NS'
     start_date = '2022-01-01'
-    end_date = '2024-07-21'
+    end_date = '2025-01-31'
 
     df = load_stock_data(ticker, start_date, end_date)
     growing_stocks = identify_growing_stocks(df)
